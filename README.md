@@ -2,3 +2,5 @@
 
 
 Hoal Tomi, edite el repositorio.
+
+bruno recibi el cambio 
