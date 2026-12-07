@@ -8,4 +8,4 @@ bruno recibi el cambio
 hola cambie otra wea
 
 
-Tomi necesito que arregles algo.
+Tomi necesito que arregles el repo.
